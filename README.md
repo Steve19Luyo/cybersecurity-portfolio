@@ -45,7 +45,7 @@ This portfolio includes work in the following areas:
 - **Python** (Scripting, automation)
 - **Linux** (Ubuntu, Kali, command-line work)
 - **Wireshark**
-- **SQL** (MySQL, SQLite)
+- **SQL** (MySQL, SQLite,postgreSQL)
 - **Nmap**
 - **Metasploit** (In progress)
 - **Git & GitHub**
