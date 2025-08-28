@@ -3,11 +3,8 @@ A hands-on cybersecurity portfolio showcasing projects, labs, tools, and certifi
 
 # Steve Okoth | Cybersecurity Portfolio
 
-Welcome to my cybersecurity portfolio. This space documents my hands-on experience with key areas of cybersecurity, ranging from system auditing and network analysis to scripting and incident response. It brings together projects, notes, tools, and writeups developed as part of my training, coursework, and continuous learning.
+Welcome to my cybersecurity portfolio. This space documents my hands-on experience with key areas of cybersecurity, ranging from system auditing and network analysis to scripting and incident response. It brings together projects, notes, tools, and writeups developed as part of my training, coursework, and continuous learning. I recently completed Google Cybersecurity Certificate which equipped me with hands-on training in Linux, SQL, Python, SIEM tools, incident response, threat modeling, and security hardening.
 
-I'm currently pursuing the **Google Cybersecurity Certificate** and working through the **Cisco CCNA**, with a strong interest in practical, systems-based security work — especially using open-source tools and Linux environments.
-
----
 
 ## 🔍 Areas Covered
 
@@ -45,18 +42,18 @@ This portfolio includes work in the following areas:
 - **Python** (Scripting, automation)
 - **Linux** (Ubuntu, Kali, command-line work)
 - **Wireshark**
+- **tcpdump**
 - **SQL** (MySQL, SQLite,postgreSQL)
 - **Nmap**
-- **Metasploit** (In progress)
 - **Git & GitHub**
 
 
 
 ## 📜 Certifications
 
-- Google Cybersecurity Certificate *(in progress)*
+- Google Cybersecurity Certificate 
 - Cisco Certified Network Associate (CCNA) *(in progress)*
-- TryHackMe and CTF labs (select writeups coming soon)
+- TryHackMe and CTF labs 
 
 
 ## 👋 About Me
