@@ -45,18 +45,18 @@ This portfolio includes work in the following areas:
 - **Python** (Scripting, automation)
 - **Linux** (Ubuntu, Kali, command-line work)
 - **Wireshark**
+- **tcpdump**
 - **SQL** (MySQL, SQLite,postgreSQL)
 - **Nmap**
-- **Metasploit** (In progress)
 - **Git & GitHub**
 
 
 
 ## 📜 Certifications
 
-- Google Cybersecurity Certificate *(in progress)*
+- Google Cybersecurity Certificate 
 - Cisco Certified Network Associate (CCNA) *(in progress)*
-- TryHackMe and CTF labs (select writeups coming soon)
+- TryHackMe and CTF labs 
 
 
 ## 👋 About Me
