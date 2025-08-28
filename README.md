@@ -5,8 +5,7 @@ A hands-on cybersecurity portfolio showcasing projects, labs, tools, and certifi
 
 Welcome to my cybersecurity portfolio. This space documents my hands-on experience with key areas of cybersecurity, ranging from system auditing and network analysis to scripting and incident response. It brings together projects, notes, tools, and writeups developed as part of my training, coursework, and continuous learning.
 
-I'm currently pursuing the **Google Cybersecurity Certificate** and working through the **Cisco CCNA**, with a strong interest in practical, systems-based security work — especially using open-source tools and Linux environments.
-
+I recently completed Google Cybersecurity Certificate which equipped me with hands-on training in Linux, SQL, Python, SIEM tools, incident response, threat modeling, and security hardening.
 ---
 
 ## 🔍 Areas Covered
