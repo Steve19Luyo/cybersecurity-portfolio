@@ -1,66 +1,137 @@
-# cybersecurity-portfolio
-A hands-on cybersecurity portfolio showcasing projects, labs, tools, and certifications in cybersecurity, threat detection, and ethical hacking.
-
-# Steve Okoth | Cybersecurity Portfolio
-
-Welcome to my cybersecurity portfolio. This space documents my hands-on experience with key areas of cybersecurity, ranging from system auditing and network analysis to scripting and incident response. It brings together projects, notes, tools, and writeups developed as part of my training, coursework, and continuous learning. I recently completed Google Cybersecurity Certificate which equipped me with hands-on training in Linux, SQL, Python, SIEM tools, incident response, threat modeling, and security hardening.
-
-
-## 🔍 Areas Covered
-
-This portfolio includes work in the following areas:
-
-- **Security Audits**  
-  Reports and recommendations based on simulated audits of small business systems, covering vulnerabilities, risk prioritization, and proposed mitigations.
-
-- **Network Structure & Security Analysis**  
-  Diagrams, analysis, and assessments of network configurations — focused on traffic flow, segmentation, and exposure.
-
-- **Linux File Permissions**  
-  Scripts and documentation using commands like `chmod`, `chown`, and `umask` to demonstrate secure permission practices.
-
-- **SQL Query Filtering & Defense**  
-  Practical examples of how SQL queries can be hardened against injection and misuse, particularly in user input scenarios.
-
-- **Vulnerability Discovery for SMBs**  
-  Identification and documentation of common security issues in small environments, with a focus on realistic constraints.
-
-- **Incident Handling Logs**  
-  A journal-style approach to documenting mock security incidents, including detection steps, containment actions, and communication notes.
-
-- **Text File Parsing for Security Use Cases**  
-  Python scripts to extract meaningful information from log files, configuration dumps, and alerts.
-
-- **Professional Materials**  
-  My resume, professional statement, and branding materials tailored for roles in cybersecurity and information systems.
-
+Absolutely. Here’s the **complete, polished README only**, ready to paste into GitHub:
 
 ---
 
-## 🔧 Tools & Technologies
+# Steve Okoth | Offensive Security & Penetration Testing
 
-- **Python** (Scripting, automation)
-- **Linux** (Ubuntu, Kali, command-line work)
-- **Wireshark**
-- **tcpdump**
-- **SQL** (MySQL, SQLite,postgreSQL)
-- **Nmap**
-- **Git & GitHub**
+I am an aspiring offensive security specialist focused on understanding how systems break — and documenting that process with clarity and discipline.
 
+My training combines structured attack simulation, framework-aligned testing, and hands-on exploitation practice through:
 
+* TryHackMe – Junior Penetration Tester Path
+* Cisco – Ethical Hacker (In Progress)
+* Strathmore University iLab – Certificate in Penetration Testing
 
-## 📜 Certifications
+I apply professional methodologies including the OWASP Web Security Testing Guide (WSTG) and Mobile Application Security Testing Guide (MASTG) to structure assessments from reconnaissance to remediation.
 
-- Google Cybersecurity Certificate 
-- Cisco Certified Network Associate (CCNA) *(in progress)*
-- TryHackMe and CTF labs 
+This portfolio documents executed labs, exploitation workflows, and structured penetration testing reports aligned with real-world offensive security practice.
 
+---
 
-## 👋 About Me
+# 🔴 Offensive Security Skillset
 
-I’m Steve Okoth, currently studying BBIT with a focus on cybersecurity. My interest lies in combining technical knowledge with real-world problem-solving — especially where security meets systems thinking. This portfolio is a reflection of my skills, growth, and passion for the field.
+### 🧭 Reconnaissance & Enumeration
 
-Feel free to explore the work, suggest improvements, or connect.
+![Nmap](https://img.shields.io/badge/Nmap-Advanced%20Scanning-1f4f8b?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-Traffic%20Analysis-1679A7?style=for-the-badge)
+![Service Enumeration](https://img.shields.io/badge/Service%20Enumeration-Attack%20Surface-blue?style=for-the-badge)
 
+---
 
+### 🌐 Web Application Exploitation
 
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-Web%20Testing-orange?style=for-the-badge)
+![SQL Injection](https://img.shields.io/badge/SQL%20Injection-Exploitation-red?style=for-the-badge)
+![XSS](https://img.shields.io/badge/XSS-Exploitation-critical?style=for-the-badge)
+![Authentication Testing](https://img.shields.io/badge/Auth%20Testing-Bypass-darkred?style=for-the-badge)
+
+---
+
+### 🖥 Exploitation & Post-Exploitation
+
+![Metasploit](https://img.shields.io/badge/Metasploit-Exploitation-2e2e2e?style=for-the-badge)
+![Linux PrivEsc](https://img.shields.io/badge/Linux-Privilege%20Escalation-black?style=for-the-badge)
+![Post Exploitation](https://img.shields.io/badge/Post--Exploitation-Impact%20Analysis-8b0000?style=for-the-badge)
+
+---
+
+### 📱 Mobile Application Security
+
+![Android Testing](https://img.shields.io/badge/Android-Security%20Testing-3DDC84?style=for-the-badge)
+![OWASP WSTG](https://img.shields.io/badge/OWASP-WSTG-purple?style=for-the-badge)
+![OWASP MASTG](https://img.shields.io/badge/OWASP-MASTG-6a0dad?style=for-the-badge)
+
+---
+
+# 🎓 Structured Offensive Training
+
+## Junior Penetration Tester Path
+
+TryHackMe
+
+Hands-on training in:
+
+* Web exploitation (SQLi, XSS, authentication flaws)
+* Burp Suite workflow mastery
+* Metasploit fundamentals
+* Linux and Windows privilege escalation
+* Reconnaissance and enumeration methodology
+* Structured penetration test reporting
+
+Full attack lifecycle: Reconnaissance → Enumeration → Exploitation → Post-Exploitation → Reporting
+
+---
+
+## Ethical Hacker (In Progress)
+
+Cisco
+
+Focus areas:
+
+* Penetration testing lifecycle
+* Vulnerability scanning and validation
+* Exploit fundamentals
+* Risk classification and remediation guidance
+* Professional ethics in offensive security
+
+---
+
+## Certificate in Penetration Testing
+
+Strathmore University – iLab
+
+Practical lab experience in:
+
+* Information gathering and OSINT techniques
+* Nmap scanning and service fingerprinting
+* Wireshark packet-level inspection
+* Android application testing using OWASP MASTG
+* Web application information gathering guided by OWASP WSTG
+
+---
+
+## Foundation
+
+Google Cybersecurity Certificate
+
+Grounding in Linux systems, Python scripting, SQL, and security fundamentals — forming the base for offensive capability.
+
+---
+
+# 📂 What This Repository Demonstrates
+
+Inside this portfolio you will find:
+
+* Structured reconnaissance reports
+* Web application exploitation writeups
+* Network penetration testing exercises
+* Mobile application security assessments
+* Privilege escalation walkthroughs
+* Technical documentation with remediation recommendations
+
+Each section reflects practical execution — not theoretical summaries.
+
+---
+
+# 🎯 Professional Objective
+
+I am pursuing a junior penetration testing or offensive security role where I can:
+
+* Contribute structured assessments
+* Strengthen exploit development skills
+* Refine adversarial thinking
+* Continuously align with professional testing standards
+
+I am early in my career — but deliberate in how I train, document, and grow.
+
+If you are looking for someone building real offensive capability with discipline and ambition, I invite you to explore the work.
